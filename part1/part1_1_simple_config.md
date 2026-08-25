@@ -35,7 +35,7 @@ gem5 user, it's up to you how simple or complicated to make your
 configuration scripts.
 
 There are a number of example configuration scripts that ship with gem5
-in `lab0/buildspace/gem5/configs/examples`. Most of these scripts are all-encompassing and
+in `lab0/buildspace/gem5/configs/example/`. Most of these scripts are all-encompassing and
 allow users to specify almost all options on the command line. Instead
 of starting with these complex script, in this book we are going to
 start with the most simple script that can run gem5 and build from
