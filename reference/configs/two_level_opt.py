@@ -5,7 +5,7 @@ from caches_opt import *
 import argparse
 
 parser = argparse.ArgumentParser(description='A simple system with 2-level cache.')
-parser.add_argument("binary", default="tests/test-progs/hello/bin/arm/linux/hello", nargs="?", type=str,
+parser.add_argument("binary", default="../buildspace/gem5/tests/test-progs/hello/bin/arm/linux/hello", nargs="?", type=str,
                     help="Path to the binary to execute.")
 parser.add_argument("--l1i_size",
                     help=f"L1 instruction cache size. Default: 16kB.")

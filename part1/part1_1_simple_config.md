@@ -267,7 +267,7 @@ to use the process as it's workload, and finally create the functional
 execution contexts in the CPU.
 
 ```python
-binary = 'tests/test-progs/hello/bin/arm/linux/hello'
+binary = '../buildspace/gem5/tests/test-progs/hello/bin/arm/linux/hello'
 
 # for gem5 V21 and beyond (we are using V25)
 system.workload = SEWorkload.init_compatible(binary)
